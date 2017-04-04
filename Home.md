@@ -1,0 +1,2 @@
+- edit .gsl
+- run package.bat
